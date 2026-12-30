@@ -28,3 +28,9 @@ Open `index.html` in a browser or serve the folder locally:
 
 ```bash
 python3 -m http.server 8000
+```
+
+## Analytics
+
+Uses cookieless Umami Cloud analytics (configured in `index.html`).
+
