@@ -279,11 +279,7 @@
 
         obj.material.wireframe = state.viewMode === 'wireframe';
 
-        if (state.viewMode === 'xray' && partMeta.xrayTarget && !isSelected) {
-          obj.material.transparent = true;
-          obj.material.opacity = 0.12;
-          obj.material.depthWrite = false;
-        } else if (dimOthers) {
+        if (dimOthers) {
           obj.material.transparent = true;
           obj.material.opacity = Math.min(orig.opacity, 0.3);
           obj.material.depthWrite = orig.opacity >= 0.99 ? false : orig.depthWrite;
